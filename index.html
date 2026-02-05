@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Per Te 🤍</title>
+<style>
+body {
+    background: linear-gradient(#111, #000);
+    color: #fff;
+    font-family: "Georgia", serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+.lettera {
+    background: rgba(255,255,255,0.05);
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 600px;
+    box-shadow: 0 0 40px rgba(255,255,255,0.2);
+    animation: open 2s ease forwards;
+}
+
+@keyframes open {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+p {
+    line-height: 1.6;
+}
+
+.heart {
+    position: absolute;
+    color: white;
+    font-size: 18px;
+    animation: float 8s linear infinite;
+}
+
+@keyframes float {
+    from { transform: translateY(100vh); opacity: 1; }
+    to { transform: translateY(-10vh); opacity: 0; }
+}
+</style>
+</head>
+<body>
+
+<div class="lettera">
+<p><strong>Amore mio,</strong></p>
+
+<p>so che sono un rompipalle e che spesso mi metto a scriverti quando dormi…<br>
+è solo che sento la tua mancanza quando non ti sento.</p>
+
+<p>Volevo dirti una cosa,<br>
+una di quelle che spero ti strappi un sorriso<br>
+anche nei momenti in cui fai più fatica a vederlo.</p>
+
+<p>Voglio che tu sappia una cosa molto semplice, ma molto vera.<br>
+Oggi abbiamo parlato dei vestiti che ti piacciono e di come, in questo momento,
+fai fatica ad amare il tuo fisico.</p>
+
+<p>So di non essere bravissimo con le parole,<br>
+ma volevo ribadirti questo:<br>
+<strong>ai miei occhi sei bellissima così come sei,</strong><br>
+esattamente adesso, in questo momento della tua vita.</p>
+
+<p>Non c’è niente di te che io vorrei diverso.<br>
+Niente da sistemare, niente da cambiare.<br>
+Il modo in cui sei, il modo in cui ti muovi,<br>
+il modo in cui occupi il mondo<br>
+è una delle cose che più mi fa impazzire di te.</p>
+
+<p>So che a volte sei dura con te stessa,<br>
+che ti guardi con occhi che non ti fanno giustizia.<br>
+Vorrei solo, anche per un attimo,<br>
+che potessi vederti come ti vedo io:<br>
+<strong>bella, desiderabile, incredibilmente tua.</strong></p>
+
+<p><strong>Sei abbastanza.</strong><br>
+<strong>Sei più che abbastanza.</strong><br>
+E meriti di sentirti amata<br>
+senza dover diventare nient’altro.</p>
+
+<p>Sono fiero di te, <strong>Serena</strong>.<br>
+Di chi sei, di come affronti le cose,<br>
+e di quanto sei forte anche quando non te ne accorgi.</p>
+
+<p>Sei tutto quello che volevo da una ragazza.<br>
+<strong>Davvero.</strong> 🤍</p>
+</div>
+
+<script>
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "🤍";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 8000);
+}
+
+setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>
